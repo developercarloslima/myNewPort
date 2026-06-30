@@ -28,3 +28,9 @@ Abra o arquivo `index.html` no navegador ou use a extensão Live Server no VS Co
 - Links dos projetos marcados com `#`.
 - Número do WhatsApp, caso queira adicionar botão direto.
 - Descrição dos projetos quando estiverem finalizados.
+
+
+## Atualização realizada
+
+- Foto de perfil adicionada no cartão profissional da seção hero.
+- Arquivo da imagem: `icon-perfil.png`.
